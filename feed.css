@@ -1,0 +1,191 @@
+
+
+
+
+/* ===================== Global Styles ===================== */
+body {
+    background: #f0f2f5;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.5s, color 0.5s;
+}
+body.dark-mode { background: #121212; color: #f1f1f1; }
+
+/* ===================== Login / Signup Cards ===================== */
+.login-card {
+    max-width: 450px;
+    margin: 5% auto;
+    padding: 2.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    background-color: #fff;
+}
+body.dark-mode .login-card { background-color: #1e1e1e; color: #f1f1f1; }
+.form { display:none; flex-direction: column; gap:1rem; }
+.form.active { display:flex; animation: slideFade 0.5s ease; }
+@keyframes slideFade { from {opacity:0; transform: translateY(20px);} to {opacity:1; transform: translateY(0);} }
+
+/* ===================== Feed Card ===================== */
+.navbar{
+    background-color: #31036d;
+}
+.feed-card {
+    border-radius: 1rem;
+    max-width: 700px;
+    margin: 1.5rem auto;
+    padding: 2rem;
+    min-height: 220px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    background-color: #fff;
+}
+body.dark-mode .feed-card { background-color: #1e1e1e; color: #f1f1f1; }
+.feed-card:hover { transform: scale(1.02); box-shadow: 0 12px 25px rgba(0,0,0,0.2); }
+
+/* ===================== Post Cards ===================== */
+#postBtn{
+position: relative;
+  display: inline-block;
+  /* margin: 15px; */
+  /* padding: 15px 30px; */
+  text-align: center;
+  font-size: 18px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: #31036d;
+  background: transparent;
+  cursor: pointer;
+  transition: ease-out 0.5s;
+  border: 1px solid #31036d;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 0 #31036d;
+}
+
+#postBtn:hover {
+  color: white;
+  box-shadow: inset 0 -100px 0 0 #31036d;
+}
+#postBtn:active {
+   transform: scale(0.9);
+
+}
+
+
+
+.theme {
+    position: relative;
+    display: inline-block;
+    padding: 5px 10px;
+    text-align: center;
+    font-size: 18px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: #ffffff;
+    background: transparent;
+    cursor: pointer;
+    transition: ease-out 0.5s;
+    /* border: 1px solid #ffffff; */
+    border: none;
+    border-radius: 10px;
+    box-shadow: inset 0 0 0 0 #ffffff;
+}
+
+
+
+
+.theme:hover {
+   color: white;
+   border: 1px solid black;
+  box-shadow: inset 0 -100px 0 0 black;
+}
+
+.theme:before {
+    transform: scale(0.9);
+}
+
+.logout {
+    position: relative;
+    display: inline-block;
+    padding: 5px 10px;
+    text-align: center;
+    font-size: 18px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: #ffffff;
+    background: transparent;
+    cursor: pointer;
+    transition: ease-out 0.5s;
+    /* border: 1px solid #ffffff; */
+    border: none;
+    border-radius: 10px;
+    box-shadow: inset 0 0 0 0 #ffffff;
+}
+
+
+
+
+.logout:hover {
+   color: white;
+   border: 1px solid rgb(133, 2, 2);
+  box-shadow: inset 0 -100px 0 0 rgb(133, 2, 2);
+}
+
+.logout:before {
+    transform: scale(0.9);
+}
+
+.post-card {
+    border-radius: 1rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    min-height: 150px;
+    animation: fadeIn 0.5s ease forwards;
+    background-color: #fff;
+    padding: 1.5rem;
+    margin-bottom:1.5rem;
+}
+body.dark-mode .post-card { background-color: #1e1e1e; color: #f1f1f1; }
+.post-card:hover { transform: translateY(-5px); box-shadow:0 12px 30px rgba(0,0,0,0.2); }
+
+/* ===================== Post Header ===================== */
+.post-header { display:flex; align-items:center; margin-bottom:0.5rem; }
+.post-header img.avatar { width:50px; height:50px; border-radius:50%; margin-right:1rem; }
+
+/* ===================== Post Image ===================== */
+.post-card img { width:100%; border-radius:0.75rem; transition: transform 0.3s; }
+
+
+/* ===================== Post Footer ===================== */
+.post-footer { display:flex; gap:1rem; margin-top:0.5rem; }
+.post-footer button { cursor:pointer; background:none; border:none; transition: transform 0.3s; }
+.post-footer button:hover { transform: scale(1.3); }
+.heart { animation: pulse 0.3s ease forwards; }
+@keyframes pulse { 0%{transform:scale(1);} 50%{transform:scale(1.4);} 100%{transform:scale(1);} }
+
+/* ===================== Comment Section ===================== */
+.comment-section { border-top:1px solid #ccc; padding-top:0.5rem; margin-top:1rem; }
+.comment-section .existing-comments p {
+    background:#f0f2f5;
+    padding:0.5rem 0.75rem;
+    border-radius:0.5rem;
+    margin-bottom:0.3rem;
+    font-size:0.9rem;
+}
+body.dark-mode .comment-section .existing-comments p { background:#2c2c2c; color:#f1f1f1; }
+
+/* ===================== Textarea & Inputs ===================== */
+textarea,input { transition: all 0.3s; }
+textarea:focus,input:focus { border-color:#4facfe; box-shadow:0 0 8px rgba(79,172,254,0.4); outline:none; }
+
+
+/* ===================== Animations ===================== */
+@keyframes fadeIn { from {opacity:0; transform:translateY(20px);} to {opacity:1; transform:translateY(0);} }
+
+/* ===================== Responsive ===================== */
+@media(max-width:768px){
+    .feed-card { padding:2rem; min-height:250px; }
+    .login-card { padding:2rem; }
+}
+@media(max-width:576px){
+    .feed-card { padding:1.5rem; min-height:220px; }
+    .login-card { padding:1.5rem; }
+    input,textarea,button,select { font-size:0.9rem; }
+}
